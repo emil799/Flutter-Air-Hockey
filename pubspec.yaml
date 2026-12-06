@@ -1,0 +1,58 @@
+name: flutter_air_hockey
+description: "Neon Air Hockey Game"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.2.1
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon.png
+  # fonts:
+  #   - family: Poppins
+  #     fonts:
+  #       - asset: assets/fonts/poppins/Poppins-Regular.ttf
+  #       - asset: assets/fonts/poppins/Poppins-Italic.ttf
+  #         style: italic
+  #       - asset: assets/fonts/poppins/Poppins-Bold.ttf
+  #         weight: 700
+  #   - family: Fredoka
+  #     fonts:
+  #       - asset: assets/fonts/fredoka/Fredoka-Regular.ttf
+  #       - asset: assets/fonts/fredoka/Fredoka-Bold.ttf
+  #         weight: 700
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path_android: "assets/icon.png"
+  image_path_ios: "assets/icon.png"
+  adaptive_icon_foreground: "assets/icon.png"
+  adaptive_icon_background: "#ffffff"
+  adaptive_icon_padding: false
+  remove_alpha_ios: true
+  web:
+    generate: true
+    image_path: "assets/icon.png"
+  windows:
+    generate: true
+    image_path: "assets/icon.png"
+  macos:
+    generate: true
+    image_path: "assets/icon.png"
+
+dependency_overrides:
+  url_launcher_android: ^6.0.0
