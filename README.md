@@ -30,4 +30,4 @@ This is a **Neon Air Hockey** game built with Flutter and Dart, allowing you to 
 
 You can download the Android APK to play the game on your Android device.
 
-[Download APK](https://github.com/emil799/flutter_air_hockey/releases/tag/v.1.0.0/flutter_air_hockey.apk)
+[Download APK](https://github.com/emil799/Flutter-Air-Hockey/releases/tag/v.1.0.0)
